@@ -57,7 +57,7 @@ export default function Home() {
 }
 
 const container = {
-  position: "relative", // 🔥 IMPORTANT
+  position: "relative", 
   display: "flex",
   flexDirection: "column",
   alignItems: "center",

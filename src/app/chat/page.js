@@ -40,7 +40,7 @@ export default function ChatPage() {
 
     return (
         <div className="p-4">
-            <h1 className="text-xl font-bold">AI Chat 💬</h1>
+            <h1 className="text-xl font-bold">AI Chat</h1>
 
             <div className="mt-4 border p-3 h-80 overflow-y-auto">
                 {messages.map((msg, i) => (
