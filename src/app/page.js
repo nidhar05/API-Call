@@ -17,13 +17,7 @@ export default function Home() {
     }
   };
 
-  const handleLogin = () => {
-    setMessage("Login successfully");
-  };
-
-  const handleSignup = () => {
-    setMessage("Signup successfully");
-  };
+ 
 
   useEffect(() => {
     fetchUser();
@@ -34,8 +28,6 @@ export default function Home() {
 
       <div style={topRight}>
         <button onClick={() => router.push("/chat")} style={btnPrimary}>Chat</button>
-        <button onClick={handleLogin} style={btnPrimary}>Login</button>
-        <button onClick={handleSignup} style={btnSecondary}>Signup</button>
       </div>
 
       {message && (
