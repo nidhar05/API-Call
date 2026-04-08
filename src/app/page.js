@@ -1,9 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 
 export default function Home() {
   const [user, setUser] = useState(null);
   const [message, setMessage] = useState("");
+  const router = useRouter();
 
   const fetchUser = async () => {
     try {
@@ -29,8 +31,9 @@ export default function Home() {
 
   return (
     <div style={container}>
-      
+
       <div style={topRight}>
+        <button onClick={() => router.push("/chat")} style={btnPrimary}>Chat</button>
         <button onClick={handleLogin} style={btnPrimary}>Login</button>
         <button onClick={handleSignup} style={btnSecondary}>Signup</button>
       </div>
@@ -44,7 +47,7 @@ export default function Home() {
       {user && (
         <div>
           <img src={user.picture.large} alt="user" style={{ paddingLeft: "70px" }} />
-          
+
           <h2 style={nameStyle}>
             {user.name.first} {user.name.last}
           </h2>
